@@ -14,10 +14,11 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <rect x="16" y="0" width="6" height="630" fill="#b34230"/>
   <text x="96" y="196" font-family="${SERIF}" font-size="78" font-weight="700" fill="#1b2e4d">亀戸の歴史と文化</text>
   <text x="96" y="280" font-family="${SERIF}" font-size="44" font-weight="600" fill="#27406a">ガイド</text>
-  <text x="96" y="372" font-family="${FONT}" font-size="26" fill="#4f5560">天神社と香取神社・亀戸大根・船橋屋のくず餅・広重の浮世絵まで、</text>
-  <text x="96" y="410" font-family="${FONT}" font-size="26" fill="#4f5560">下町・亀戸の歴史と文化を一次資料で確かめながら紹介する無料サイト</text>
-  <line x1="96" y1="476" x2="720" y2="476" stroke="#d9d1bd" stroke-width="2"/>
-  <text x="96" y="528" font-family="${FONT}" font-size="24" fill="#27406a" font-weight="600">study-apps.com/kameido-history/</text>
+  <text x="96" y="364" font-family="${FONT}" font-size="26" fill="#4f5560">天神社と香取神社・亀戸大根・船橋屋のくず餅・</text>
+  <text x="96" y="402" font-family="${FONT}" font-size="26" fill="#4f5560">広重の浮世絵まで、下町・亀戸の歴史と文化を</text>
+  <text x="96" y="440" font-family="${FONT}" font-size="26" fill="#4f5560">一次資料で確かめながら紹介する無料サイト</text>
+  <line x1="96" y1="488" x2="720" y2="488" stroke="#d9d1bd" stroke-width="2"/>
+  <text x="96" y="536" font-family="${FONT}" font-size="24" fill="#27406a" font-weight="600">study-apps.com/kameido-history/</text>
   <!-- 亀（甲羅）— 亀戸の象徴 -->
   <g transform="translate(1000 312)">
     <circle r="128" fill="#ffffff" stroke="#27406a" stroke-width="3"/>
