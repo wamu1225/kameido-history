@@ -859,7 +859,7 @@ const FIGURE_DATA: Record<string, { caption: string; inner: string }> = {
     inner: `<div class="diagram-wrap">${nameOriginYearsSvg()}</div>`,
   },
   'name-origin': {
-    caption: '亀戸の地名の三つの説（模式図）。亀の形をした島、亀甲を思わせる井桁の古井戸「亀ヶ井」、神社の領民を指す「神戸（かみど）」の転訛——いずれの説も併存し、一つには断定されていません。',
+    caption: '亀戸の地名の三つの説（模式図）。亀の形をした島、亀甲を思わせる井桁の古井戸「亀ヶ井」、神社の領民を指す「神戸（かみど）」の転訛です。いずれの説も併存し、一つには断定されていません。',
     inner: `<div class="diagram-wrap">${nameOriginSvg()}</div>`,
   },
   'tenjin-scene': {
