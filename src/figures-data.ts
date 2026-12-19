@@ -781,6 +781,62 @@ function jikenSilenceSvg(): string {
   );
 }
 
+// 16) 東洋モスリン亀戸工場の争議（1930年）：ストライキに入った約2,500人の内訳を、人数に比例した帯で（日本労働年鑑 昭和6年版 194頁）
+function yomosuMembersSvg(): string {
+  const x0 = 16, w = 288, total = 2500;
+  const W = (n: number) => Math.round((n / total) * w * 10) / 10;
+  const a = W(1500), b = W(550), c = W(450);
+  const tx = (x: number, y: number, t: string, col = INK, fw = 400, an = 'start', sz = 12.5) =>
+    `<text x="${x}" y="${y}" font-size="${sz}" font-weight="${fw}" fill="${col}" text-anchor="${an}">${t}</text>`;
+  return (
+    `<svg class="diagram-single" viewBox="0 0 320 178" width="100%" role="img" aria-label="ストライキに入った約2,500人の内訳を人数に比例した帯で示した図。寄宿舎の女工が約1,500人で6割、通勤の女工が550人あまり、通勤の男工が約450人">` +
+    `<rect width="320" height="178" fill="${BG}"/>` +
+    tx(16, 24, 'ストライキに入った約2,500人（人数に比例）', AI_DEEP, 700, 'start', 13) +
+    `<rect x="${x0}" y="38" width="${a}" height="34" fill="${SHU}"/>` +
+    `<rect x="${x0 + a}" y="38" width="${b}" height="34" fill="${GOLD}"/>` +
+    `<rect x="${x0 + a + b}" y="38" width="${c}" height="34" fill="${AI}"/>` +
+    tx(x0 + 8, 61, '約1,500人', '#ffffff', 700, 'start', 13.5) +
+    tx(x0 + 8, 96, '寄宿舎の女工', SHU, 700) +
+    tx(x0 + 8, 113, '工場の寄宿舎に住む', INK) +
+    `<line x1="${x0 + a + b / 2}" y1="76" x2="${x0 + a + b / 2}" y2="128" stroke="${GOLD}" stroke-width="1.4"/>` +
+    tx(x0 + a + b / 2, 146, '通勤の女工', INK, 700, 'middle') +
+    tx(x0 + a + b / 2, 163, '550人あまり', INK, 400, 'middle') +
+    `<line x1="${x0 + a + b + c / 2}" y1="76" x2="${x0 + a + b + c / 2}" y2="90" stroke="${AI}" stroke-width="1.4"/>` +
+    tx(x0 + w, 106, '通勤の男工', AI_DEEP, 700, 'end') +
+    tx(x0 + w, 123, '約450人', AI_DEEP, 400, 'end') +
+    `</svg>`
+  );
+}
+
+// 17) 同じ争議の60日：1930年9月20日の発表から11月21日の覚書までを、日付に比例した線で
+function yomosuDaysSvg(): string {
+  const x0 = 18, w = 284, days = 62;
+  const X = (d: number) => Math.round((x0 + (d / days) * w) * 10) / 10;
+  const tx = (x: number, y: number, t: string, col = INK, fw = 400, an = 'start', sz = 12) =>
+    `<text x="${x}" y="${y}" font-size="${sz}" font-weight="${fw}" fill="${col}" text-anchor="${an}">${t}</text>`;
+  const ev = (d: number, y: number, date: string, label: string, col: string, an = 'start') => {
+    const lx = an === 'end' ? X(d) + 4 : X(d) - 4;
+    return `<line x1="${X(d)}" y1="62" x2="${X(d)}" y2="${y - 14}" stroke="${col}" stroke-width="1.2"/>` +
+      tx(lx, y, date, col, 700, an, 12.5) + tx(lx, y + 16, label, INK, 400, an, 12);
+  };
+  return (
+    `<svg class="diagram-single" viewBox="0 0 320 262" width="100%" role="img" aria-label="1930年9月20日の工場閉鎖の発表から11月21日の覚書までの62日を、日付に比例した線で示した図。9月26日にストライキ、10月14日に137人を解雇、10月24日夜にデモと警官隊の衝突、11月21日に覚書で終わった。10月14日から25日ごろにかけて約1,050人の女工が郷里へ帰された">` +
+    `<rect width="320" height="262" fill="${BG}"/>` +
+    tx(16, 24, '1930年9月20日から11月21日まで（日付に比例）', AI_DEEP, 700, 'start', 13) +
+    `<rect x="${X(24)}" y="42" width="${X(35) - X(24)}" height="12" fill="${SHU}" fill-opacity="0.35"/>` +
+    `<line x1="${X(0)}" y1="58" x2="${X(days)}" y2="58" stroke="${AI}" stroke-width="3"/>` +
+    [[0, '9/20', 'start'], [11, '10/1', 'middle'], [42, '11/1', 'middle'], [62, '11/21', 'end']].map(([d, t, an]) =>
+      `<line x1="${X(d as number)}" y1="53" x2="${X(d as number)}" y2="63" stroke="${AI}" stroke-width="1.4"/>` +
+      tx(X(d as number), 78, t as string, AI_DEEP, 400, an as string, 11.5)).join('') +
+    ev(6, 112, '9/26', 'ストライキ', AI_DEEP) +
+    ev(24, 200, '10/14', '137人を解雇', SHU) +
+    ev(34, 156, '10/24夜', 'デモで警官隊と衝突', SHU) +
+    ev(62, 112, '11/21', '覚書で終わる', AI_DEEP, 'end') +
+    tx(16, 244, '赤い帯：約1,050人の女工が郷里へ帰された時期', SHU, 700, 'start', 12) +
+    `</svg>`
+  );
+}
+
 // 14) 亀戸七福神めぐり：江東区観光協会のおすすめルートを、区間の徒歩時間に比例した縦の道で
 function shichifukujinRouteSvg(): string {
   const k = 4.2, top = 40, x = 108;
@@ -953,6 +1009,14 @@ const FIGURE_DATA: Record<string, { caption: string; inner: string }> = {
   'zeniza-timeline': {
     caption: '帯の長さは年数に比例。左端のかすみは、操業を始めた年が分からない期間です。文銭を作った15年は、銭座が続いた期間の7分の1ほどにあたります。',
     inner: `<div class="diagram-wrap">${zenizaTimelineSvg()}</div>`,
+  },
+  'yomosu-members': {
+    caption: '1930年9月のストライキに入った、亀戸第一、第三、第四工場の約2,500人の内訳（帯の長さは人数に比例。日本労働年鑑 昭和6年版による）。6割は工場の寄宿舎に住む女工でした。',
+    inner: `<div class="diagram-wrap">${yomosuMembersSvg()}</div>`,
+  },
+  'yomosu-days': {
+    caption: '工場閉鎖の発表から覚書まで、62日の動き（線の長さは日数に比例）。赤い帯は、会社が親を呼び寄せて女工を郷里へ帰した時期で、10月25日ごろまでに約1,050人が工場を離れました。',
+    inner: `<div class="diagram-wrap">${yomosuDaysSvg()}</div>`,
   },
   'jiken-silence': {
     caption: '帯の長さは日数に比例（1923年9月1日〜10月10日）。赤い帯は殺害の日で、証言の9月3日夜と警察発表の4日夜〜5日未明の両方を含みます。右の灰色の帯は、事件が公表されるまでの期間です。',
