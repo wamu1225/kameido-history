@@ -54,6 +54,8 @@ const REF = {
   ndlKameido: { label: '錦絵でたのしむ江戸の名所「亀戸」（亀戸宰府天満宮・梅屋敷）', publisher: '国立国会図書館', url: 'https://www.ndl.go.jp/landmarks/sights/kameido' },
   gacGoghPlum: { label: 'Flowering plum orchard: after Hiroshige（作品解説）', publisher: 'ゴッホ美術館（Google Arts & Culture 掲載）', url: 'https://artsandculture.google.com/asset/2wF6nM1fOWEp8Q' },
   kotoShisekiUmeyashiki: { label: '梅屋敷跡（江東区登録史跡）', publisher: '江東区（公式）', url: 'https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16103.html' },
+  kotoUmeyashikiAccess: { label: '亀戸梅屋敷（所在地・亀戸駅から徒歩7分）', publisher: '江東区（公式）', url: 'https://www.city.koto.lg.jp/promotion/spot/kamedoume.html' },
+  chibaTenjinKeidai: { label: '名所江戸百景 亀戸天神境内（制作年：安政3年）', publisher: '千葉市美術館', url: 'https://www.ccma-net.jp/collection/works/9747/' },
   kotoKankoUmeyashikiAto: { label: '梅屋敷跡（臥龍梅の命名・廃園の経緯）', publisher: '江東おでかけ情報局（江東区観光協会）', url: 'https://koto-kanko.jp/tourism/detail_spot.php?sid=S00196' },
   jalanHorumon: { label: 'ホルモンの聖地「亀戸」のおすすめホルモン7店！安くて旨い名店ばかり', publisher: 'じゃらんニュース', url: 'https://www.jalan.net/news/article/690667/' },
   kotohareHorumon: { label: '亀戸はなぜホルモンの聖地になったのか', publisher: 'KOTOHARE（地域情報メディア）', url: 'https://kotohare.com/kameido-hormone' },
@@ -158,7 +160,7 @@ export const articles: Article[] = [
     group: '歴史',
     description: '665年の香取神社の社伝から1947年の江東区の成立まで、1282年にわたる亀戸の17の出来事を年表で並べ、社伝で伝わる年と記録で確かめられる年を分けて読みます。気になる出来事から各ページへ進めます。',
     icon: 'scroll',
-    lead: '亀戸の年表は、665年の社伝から1947年の江東区の成立まで、1282年あります。江東区の町名の表が亀戸村の起立を「1398年以前」と書くので、記録のある側は600年ほどで、その前の600年あまりは神社の社伝が伝える年です。',
+    lead: '亀戸の年表は、665年の社伝から1947年の江東区の成立まで、1282年あります。江東区の町名の表が亀戸村の起立を「1398年以前」と書くので、記録のある側は約550年で、その前の700年あまりは神社の社伝が伝える年です。',
     toc: ['社伝の年と記録の年', '年表でたどる亀戸', '知りたいことから、各ページへ'],
     content: `## 社伝の年と記録の年
 
@@ -180,7 +182,7 @@ export const articles: Article[] = [
 - 江戸の亀戸：[銭座](/kameido-history/zeniza/)（1671年の江戸図から1773年の廃止まで）、[亀戸大根](/kameido-history/daikon/)、[船橋屋のくず餅](/kameido-history/kuzumochi/)、[広重の浮世絵](/kameido-history/ukiyoe/)
 - 近代と戦争：[東武亀戸線](/kameido-history/kotsu/)、[時計の街](/kameido-history/tokei-machi/)、[亀戸事件](/kameido-history/kameido-jiken/)、[東京大空襲](/kameido-history/toto-kushu/)、[城東区と江東区](/kameido-history/joto-koto/)
 `,
-    updatedAt: '2026-11-22',
+    updatedAt: '2026-12-21',
     references: [REF.koto, REF.katori, REF.tenjin, REF.funabashiya, REF.fujibi, REF.seikoDesign, REF.nimuraKameido, REF.kotoOitachi],
   },
 
@@ -436,7 +438,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
     toc: ['香取神社の周辺で始まった栽培', '名前と「幻」の時代', '小さくて白い姿', 'いまの亀戸大根', '福分けまつり', 'まとめ'],
     content: `## 香取神社の周辺で始まった栽培
 
-亀戸大根は、JA東京中央会の「江戸東京野菜」に登録されている在来の野菜です。栽培は文久年間（1860〜1864年ごろ）に、亀戸香取神社の周辺で始まりました。昭和の初めごろまで作られ、神社には「亀戸大根之碑」が今も立っています。
+亀戸大根は、JA東京中央会の「江戸東京野菜」に登録されている在来の野菜です。栽培は文久年間（1861〜1864年ごろ）に、亀戸香取神社の周辺で始まりました。昭和の初めごろまで作られ、神社には「亀戸大根之碑」が今も立っています。
 
 その後、亀戸の周りが宅地になるにつれ、生産の中心は高砂地域へ移りました。
 
@@ -480,7 +482,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 - 約30cm・200g足らずで、首まで白い
 - 一度は「幻」になったが、いまは江戸川区で育てられ、3月に神社へ奉納される
 `,
-    updatedAt: '2026-11-15',
+    updatedAt: '2026-12-21',
     references: [REF.ja, REF.maff],
   },
 
@@ -614,7 +616,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 ## 同じ連作に描かれた亀戸天神の藤
 
-『名所江戸百景』には、亀戸からもう1枚、『亀戸天神境内（かめいどてんじんけいだい）』が入っています。こちらも手前に大きな物を置く描き方で、垂れ下がる藤の花の向こうに、反り上がった太鼓橋が見えます。
+『名所江戸百景』には、亀戸からもう1枚、『亀戸天神境内（かめいどてんじんけいだい）』が入っています。梅屋舗の前年、安政3年（1856年）の作です。こちらも手前に大きな物を置く描き方で、垂れ下がる藤の花の向こうに、反り上がった太鼓橋が見えます。
 
 {{figure:ukiyoe-two-views}}
 
@@ -628,8 +630,8 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 跡地は亀戸3丁目の40番と50〜53番のあたりで、1981年に江東区の史跡に登録されました。北十間川沿いに「梅屋敷跡」の碑が立っています。亀戸駅の北口から歩いて12分ほどで、亀戸天神からもすぐです。
 `,
-    updatedAt: '2026-11-15',
-    references: [REF.fujibi, REF.ndlKameido, REF.gacGoghPlum, REF.kotoKankoUmeyashikiAto, REF.kotoShisekiUmeyashiki],
+    updatedAt: '2026-12-21',
+    references: [REF.fujibi, REF.chibaTenjinKeidai, REF.ndlKameido, REF.gacGoghPlum, REF.kotoKankoUmeyashikiAto, REF.kotoShisekiUmeyashiki],
   },
 
   // ───────────────────────────── 7.5 三代歌川豊国 ─────────────────────────────
@@ -666,7 +668,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 亀戸駅の南口を出て徒歩2分、明治通りに沿って約250メートル続くのが五ノ橋豊国通り商店会です。名は、旧五ツ目の渡し（五ノ橋）のそばに住んだ三代歌川豊国にちなみます。商店街の南側には、日本庭園「三代豊国五渡亭園」があり、毎年さまざまなイベントが開かれています。園名の「五渡亭」は、国貞の号のひとつと同じ字です。
 `,
-    updatedAt: '2026-11-17',
+    updatedAt: '2026-12-21',
     references: [REF.adachiToyokuni, REF.kotoShisekiToyokuni, REF.kotoKankoGonohashi],
   },
 
@@ -682,7 +684,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
     toc: ['服部時計店から分かれた第二精工舎', '戦災を越えて、亀戸へ戻る', '本社は移っても、名前は時計を刻み続ける', 'まとめ'],
     content: `## 服部時計店から分かれた第二精工舎
 
-昭和12年（1937年）、服部時計店（現・セイコーグループ）は腕時計の生産体制を強化するため、腕時計部門を分離して新会社「第二精工舎」を設立しました。翌昭和14年（1939年）、亀戸に本社工場が竣工します。以後、半世紀以上にわたり、亀戸は腕時計づくりを担う町になりました。
+昭和12年（1937年）、服部時計店（現・セイコーグループ）は腕時計の生産体制を強化するため、腕時計部門を分離して新会社「第二精工舎」を設立しました。2年後の昭和14年（1939年）、亀戸に本社工場が竣工します。以後、半世紀以上にわたり、亀戸は腕時計づくりを担う町になりました。
 
 ## 戦災を越えて、亀戸へ戻る
 
@@ -702,7 +704,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 - 戦災で被害を受けたが1949年末までに亀戸中心の生産体制に復帰、1970年には世界初のCMOS ICクオーツウォッチを発売
 - 1993年の本社移転後、工場跡地はサンストリート亀戸（1997〜2016年）を経てカメイドクロック（2022年開業）に。名前は第二精工舎にちなむ
 `,
-    updatedAt: '2026-11-12',
+    updatedAt: '2026-12-21',
     references: [REF.seikoDesign, REF.siiHistory, REF.kameidoclockPress],
   },
 
@@ -865,7 +867,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 ## 総武鉄道、亀戸に駅ができる
 
-総武鉄道（現在のJR総武線）は1894年（明治27年）、市川〜佐倉間と本所（現在の錦糸町）〜市川間を開業し、亀戸を含む8つの駅が設けられました。[第二精工舎が亀戸に工場を構えた](/kameido-history/tokei-machi/)のは、この交通の便が整いつつあった時期です。
+総武鉄道（現在のJR総武線）は1894年（明治27年）に市川〜佐倉間と本所（現在の錦糸町）〜市川間を開業しました。亀戸駅ができたのは、その10年後の1904年（明治37年）3月29日で、翌月5日には東武亀戸線の駅も開きます。[第二精工舎が亀戸に工場を構えた](/kameido-history/tokei-machi/)のは、そこからさらに35年後の昭和14年（1939年）です。
 
 ## 江戸の水運：運河に囲まれた低地
 
@@ -879,7 +881,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 [亀戸水神宮](/kameido-history/suijingu/)のそばを走る駅名は、運河の町の名残です。[見どころめぐり](/kameido-history/spots/)の途中に、乗って曳舟まで往復する半日も組めます。
 `,
-    updatedAt: '2026-11-21',
+    updatedAt: '2026-12-21',
     references: [REF.tobuKameidoLine, REF.tetsudoComKameido1, REF.tetsudoComKameido2, REF.tokyoRiverYokojikken, REF.kameidoTurtlesSuiun1, REF.kameidoTurtlesSuiun2],
   },
 
@@ -944,11 +946,11 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
     title: '亀戸の見どころとめぐり方｜駅北口から天神・香取神社・名物まで',
     shortTitle: '見どころ・めぐり方',
     group: 'めぐる',
-    description: '亀戸駅北口から歩いて5分の梅屋敷と升本、10分の香取神社、15分の天神社、20分の龍眼寺。歩く時間と各所の所在地を、施設・寺社・区の公式情報にもとづいて並べ、亀戸のめぐり方を案内します。',
+    description: '亀戸駅北口から歩いて7分の梅屋敷と升本、10分の香取神社、15分の天神社、20分の龍眼寺。歩く時間と各所の所在地を、施設・寺社・区の公式情報にもとづいて並べ、亀戸のめぐり方を案内します。',
     icon: 'map',
-    lead: '亀戸梅屋敷の所在地は亀戸4丁目18番の8号、亀戸升本 本店は18番の9号で、番地が隣り合います。駅の北口から歩いて5分と7分、2013年開館の施設と1905年創業の店が同じ一角に並びます。',
-    toc: ['北口から5〜7分の一角', '駅から歩く時間', '餃子は1953年から', '香取神社と天神社', '「梅屋敷」がふたつある理由', '普門院は戦災の碑と歌人の墓の寺'],
-    content: `## 北口から5〜7分の一角
+    lead: '亀戸梅屋敷の所在地は亀戸4丁目18番の8号、亀戸升本 本店は18番の9号で、番地が隣り合います。駅の北口から歩いてどちらも7分、2013年開館の施設と1905年創業の店が同じ一角に並びます。',
+    toc: ['北口から7分の一角', '駅から歩く時間', '餃子は1953年から', '香取神社と天神社', '「梅屋敷」がふたつある理由', '普門院は戦災の碑と歌人の墓の寺'],
+    content: `## 北口から7分の一角
 
 亀戸梅屋敷は2013年3月に開いた施設で、江戸時代の亀戸にあった別荘「梅屋敷」をモチーフに、買い物・飲食・休憩の場を備えます。地域の交流拠点として、住民も観光客も使います。
 
@@ -980,8 +982,8 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 歌人・伊藤左千夫（いとうさちお）の墓（亀戸3-43-3）は、1981年4月10日に江東区の史跡に登録されました。1954年には、東京大空襲の供養碑が駅前の焦土からここへ移されています（[供養碑の記事](/kameido-history/toto-kushu/)）。七福神の毘沙門天をまつる札所でもあり、[七福神めぐり](/kameido-history/shosha-hoka/)の途中に立ち寄れます。
 `,
-    updatedAt: '2026-11-22',
-    references: [REF.tenjin, REF.katori, REF.masumoto, REF.kameidoGyouza, REF.kotoKankoUmeyashiki, REF.kotoItoSachio, REF.kotoKankoRyugenji],
+    updatedAt: '2026-12-21',
+    references: [REF.tenjin, REF.katori, REF.masumoto, REF.kameidoGyouza, REF.kotoKankoUmeyashiki, REF.kotoUmeyashikiAccess, REF.kotoItoSachio, REF.kotoKankoRyugenji],
   },
 
   // ───────────────────────────── 8.5 香取勝運商店街 ─────────────────────────────
@@ -1038,7 +1040,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 所在地は、江東区亀戸3-61周辺です。JR総武線・東武亀戸線の亀戸駅北口から、歩いて5分です。香取神社へは約10分、周辺には天神社、亀戸浅間神社、亀戸梅屋敷があります。問い合わせは、事務局の山長（03-3681-4975）です。
 `,
-    updatedAt: '2026-11-20',
+    updatedAt: '2026-12-21',
     references: [REF.kotoKankoKatoriShotengai, REF.tokyoNpKatoriShotengai, REF.kotoShotengaiList, REF.kotoKankoJusangen, REF.kotoKankoTenjinDori, REF.adomachiJusangen],
   },
 
@@ -1094,7 +1096,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 **亀戸を描いた有名な浮世絵はありますか？**
 
-歌川広重の『名所江戸百景』（安政4年・1857年）に『亀戸梅屋舗』と『亀戸天神境内』が描かれています。『亀戸梅屋舗』は、ゴッホが油彩で模写したことでも知られます。詳しくは [浮世絵と亀戸のページ](/kameido-history/ukiyoe/) をご覧ください。
+歌川広重の『名所江戸百景』に『亀戸天神境内』（安政3年・1856年）と『亀戸梅屋舗』（安政4年・1857年）が描かれています。『亀戸梅屋舗』は、ゴッホが油彩で模写したことでも知られます。詳しくは [浮世絵と亀戸のページ](/kameido-history/ukiyoe/) をご覧ください。
 
 **広重のほかに、亀戸に縁のある浮世絵師はいますか？**
 
@@ -1106,7 +1108,7 @@ JR総武線「亀戸駅」北口から徒歩15分。JR総武線・地下鉄半�
 
 通り自体は香取神社の参道に由来し明治の頃から発展してきましたが、現在の「昭和30年代」を思わせる看板建築の街並みは、平成23年（2011年）に東京都の補助金でつくり直されたものです。東京新聞はこの街並みを「フェイク」と表現しています。詳しくは [香取勝運商店街のページ](/kameido-history/katori-shotengai/) をご覧ください。
 `,
-    updatedAt: '2026-09-28',
+    updatedAt: '2026-12-21',
     references: [REF.koto, REF.tenjin, REF.katori, REF.ja, REF.funabashiya, REF.fujibi, REF.jalanHorumon, REF.kotoKankoKatoriShotengai, REF.tokyoNpKatoriShotengai, REF.adachiToyokuni],
   },
 ];

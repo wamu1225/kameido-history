@@ -484,8 +484,8 @@ function kotsuYearsSvg(): string {
 // 見どころの駅からの歩く時間（JR亀戸駅北口から。各施設・江東区観光協会の案内の所要時間）
 function walkMinutesSvg(): string {
   const rows: { n: string; m: number; c: string }[] = [
-    { n: '亀戸梅屋敷（観光施設）', m: 5, c: AI },
     { n: '香取勝運商店街', m: 5, c: GOLD },
+    { n: '亀戸梅屋敷（観光施設）', m: 7, c: AI },
     { n: '亀戸升本 本店', m: 7, c: GOLD },
     { n: '亀戸香取神社', m: 10, c: SHU },
     { n: '亀戸天神社', m: 15, c: SHU },
@@ -508,7 +508,7 @@ function walkMinutesSvg(): string {
   const key = (x: number, c: string, t: string) =>
     `<rect x="${x}" y="${ly - 9}" width="11" height="11" fill="${c}"/><text x="${x + 16}" y="${ly + 1}" font-size="11.5" fill="${INK}">${t}</text>`;
   return (
-    `<svg class="diagram-single" viewBox="0 0 340 ${ly + 18}" width="100%" role="img" aria-label="亀戸駅北口から6つの見どころまで歩く時間を並べた棒グラフ。梅屋敷と商店街が5分、升本が7分、香取神社が10分、天神社が15分、龍眼寺が20分">` +
+    `<svg class="diagram-single" viewBox="0 0 340 ${ly + 18}" width="100%" role="img" aria-label="亀戸駅北口から6つの見どころまで歩く時間を並べた棒グラフ。商店街が5分、梅屋敷と升本が7分、香取神社が10分、天神社が15分、龍眼寺が20分">` +
     `<rect width="340" height="${ly + 18}" fill="${BG}"/>` +
     `<text x="${x0}" y="16" font-size="12.5" font-weight="700" fill="${AI_DEEP}">JR亀戸駅北口から歩く時間</text>` +
     g + key(14, SHU, '社寺') + key(78, GOLD, '名物・商店') + key(178, AI, '施設') +
@@ -652,8 +652,8 @@ function historyTimelineSvg(): string {
     ] },
     { name: '名物と浮世絵', color: GOLD, ev: [
       { y: '1805年', l: ['船橋屋が天神門前で創業'] },
-      { y: '1857年', l: ['広重が亀戸の梅屋敷・', '天神境内を描く'] },
-      { y: '1860〜64年', l: ['香取神社周辺で', '亀戸大根の栽培が始まる'] },
+      { y: '1856〜57年', l: ['広重が亀戸の天神境内・', '梅屋敷を描く'] },
+      { y: '1861〜64年', l: ['香取神社周辺で', '亀戸大根の栽培が始まる'] },
     ] },
     { name: '近代から戦後の下町', color: AI_DEEP, ev: [
       { y: '1873年', l: ['天神社が東京府社となる'] },
@@ -931,7 +931,7 @@ const FIGURE_DATA: Record<string, { caption: string; inner: string }> = {
     inner: `<div class="diagram-wrap">${daikonShapeSvg()}</div>`,
   },
   'daikon-timeline': {
-    caption: '帯の長さは年に比例。かすむ右端は、終わった年がはっきりしない栽培の期間です。最初の栽培は1860〜1864年（文久年間）とされ、ここでは1861年に置いています。昭和の高度成長期の帯は、時期の目安です。',
+    caption: '帯の長さは年に比例。かすむ右端は、終わった年がはっきりしない栽培の期間です。最初の栽培は1861〜1864年（文久年間）とされ、ここでは1861年に置いています。昭和の高度成長期の帯は、時期の目安です。',
     inner: `<div class="diagram-wrap">${daikonTimelineSvg()}</div>`,
   },
   'daikon-calendar': {
@@ -1003,7 +1003,7 @@ const FIGURE_DATA: Record<string, { caption: string; inner: string }> = {
     inner: `<div class="diagram-wrap">${historyTimelineSvg()}</div>`,
   },
   'walk-minutes': {
-    caption: '亀戸駅北口から各スポットまでの歩く時間（各施設の案内による。棒の長さは時間に比例）。梅屋敷と商店街は5分、升本は7分、香取神社は10分、天神社は15分、龍眼寺は20分です。',
+    caption: '亀戸駅北口から各スポットまでの歩く時間（各施設の案内による。棒の長さは時間に比例）。商店街は5分、梅屋敷と升本は7分、香取神社は10分、天神社は15分、龍眼寺は20分です。',
     inner: `<div class="diagram-wrap">${walkMinutesSvg()}</div>`,
   },
   'zeniza-timeline': {
