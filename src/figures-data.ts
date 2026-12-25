@@ -783,13 +783,13 @@ function jikenSilenceSvg(): string {
 
 // 16) 東洋モスリン亀戸工場の争議（1930年）：ストライキに入った約2,500人の内訳を、人数に比例した帯で（日本労働年鑑 昭和6年版 194頁）
 function yomosuMembersSvg(): string {
-  const x0 = 16, w = 288, total = 2500;
+  const x0 = 16, w = 288, total = 2450; // 内訳の合計（1,500＋500＋450）
   const W = (n: number) => Math.round((n / total) * w * 10) / 10;
-  const a = W(1500), b = W(550), c = W(450);
+  const a = W(1500), b = W(500), c = W(450);
   const tx = (x: number, y: number, t: string, col = INK, fw = 400, an = 'start', sz = 12.5) =>
     `<text x="${x}" y="${y}" font-size="${sz}" font-weight="${fw}" fill="${col}" text-anchor="${an}">${t}</text>`;
   return (
-    `<svg class="diagram-single" viewBox="0 0 320 178" width="100%" role="img" aria-label="ストライキに入った約2,500人の内訳を人数に比例した帯で示した図。寄宿舎の女工が約1,500人で6割、通勤の女工が550人あまり、通勤の男工が約450人">` +
+    `<svg class="diagram-single" viewBox="0 0 320 178" width="100%" role="img" aria-label="ストライキに入った約2,500人の内訳を人数に比例した帯で示した図。寄宿舎の女工が約1,500人で6割、通勤の女工が500人あまり、通勤の男工が約450人">` +
     `<rect width="320" height="178" fill="${BG}"/>` +
     tx(16, 24, 'ストライキに入った約2,500人（人数に比例）', AI_DEEP, 700, 'start', 13) +
     `<rect x="${x0}" y="38" width="${a}" height="34" fill="${SHU}"/>` +
@@ -800,7 +800,7 @@ function yomosuMembersSvg(): string {
     tx(x0 + 8, 113, '工場の寄宿舎に住む', INK) +
     `<line x1="${x0 + a + b / 2}" y1="76" x2="${x0 + a + b / 2}" y2="128" stroke="${GOLD}" stroke-width="1.4"/>` +
     tx(x0 + a + b / 2, 146, '通勤の女工', INK, 700, 'middle') +
-    tx(x0 + a + b / 2, 163, '550人あまり', INK, 400, 'middle') +
+    tx(x0 + a + b / 2, 163, '500人あまり', INK, 400, 'middle') +
     `<line x1="${x0 + a + b + c / 2}" y1="76" x2="${x0 + a + b + c / 2}" y2="90" stroke="${AI}" stroke-width="1.4"/>` +
     tx(x0 + w, 106, '通勤の男工', AI_DEEP, 700, 'end') +
     tx(x0 + w, 123, '約450人', AI_DEEP, 400, 'end') +
@@ -820,7 +820,7 @@ function yomosuDaysSvg(): string {
       tx(lx, y, date, col, 700, an, 12.5) + tx(lx, y + 16, label, INK, 400, an, 12);
   };
   return (
-    `<svg class="diagram-single" viewBox="0 0 320 262" width="100%" role="img" aria-label="1930年9月20日の工場閉鎖の発表から11月21日の覚書までの62日を、日付に比例した線で示した図。9月26日にストライキ、10月14日に137人を解雇、10月24日夜にデモと警官隊の衝突、11月21日に覚書で終わった。10月14日から25日ごろにかけて約1,050人の女工が郷里へ帰された">` +
+    `<svg class="diagram-single" viewBox="0 0 320 262" width="100%" role="img" aria-label="1930年9月20日の工場閉鎖の発表から11月21日の覚書までの62日を、日付に比例した線で示した図。9月25日にストライキ、10月14日に137人を解雇、10月24日夜にデモと警官隊の衝突、11月21日に覚書で終わった。10月14日から25日ごろにかけて約1,050人の女工が郷里へ帰された">` +
     `<rect width="320" height="262" fill="${BG}"/>` +
     tx(16, 24, '1930年9月20日から11月21日まで（日付に比例）', AI_DEEP, 700, 'start', 13) +
     `<rect x="${X(24)}" y="42" width="${X(35) - X(24)}" height="12" fill="${SHU}" fill-opacity="0.35"/>` +
@@ -828,7 +828,7 @@ function yomosuDaysSvg(): string {
     [[0, '9/20', 'start'], [11, '10/1', 'middle'], [42, '11/1', 'middle'], [62, '11/21', 'end']].map(([d, t, an]) =>
       `<line x1="${X(d as number)}" y1="53" x2="${X(d as number)}" y2="63" stroke="${AI}" stroke-width="1.4"/>` +
       tx(X(d as number), 78, t as string, AI_DEEP, 400, an as string, 11.5)).join('') +
-    ev(6, 112, '9/26', 'ストライキ', AI_DEEP) +
+    ev(5, 112, '9/25', 'ストライキ', AI_DEEP) +
     ev(24, 200, '10/14', '137人を解雇', SHU) +
     ev(34, 156, '10/24夜', 'デモで警官隊と衝突', SHU) +
     ev(62, 112, '11/21', '覚書で終わる', AI_DEEP, 'end') +
